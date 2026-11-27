@@ -26,12 +26,7 @@ programa{
 
 
   funcao adicionar_produto(){
-    escolha (opcao_menu_principal){
-        // ====================================================
-				// C - CREATE (Adicionar Itens ao Carrinho)
-				// ====================================================
-				caso 1:
-					limpa()
+    limpa()
 					escreva("--- CATÁLOGO DE PRODUTOS ---\n")
 					escreva("1. Camisa Esportiva (Estoque: ", estoque_prod1, ") - R$ ", preco_prod1, "\n")
 					escreva("2. Boné Casual      (Estoque: ", estoque_prod2, ") - R$ ", preco_prod2, "\n")
@@ -78,8 +73,6 @@ programa{
 					
 					escreva("\nPressione ENTER para voltar ao menu...")
 					leia(tecla_pausa)
-					pare
-    }
   }
 
 	funcao inicio(){
@@ -103,7 +96,12 @@ programa{
 			leia(opcao_menu_principal)
 
 			escolha (opcao_menu_principal){
-				
+				// ====================================================
+				// C - CREATE (Adicionar Itens ao Carrinho)
+				// ====================================================
+				caso 1:
+					adicionar_produto()
+					pare
 
 				// ====================================================
 				// R - READ (Visualizar o Carrinho)

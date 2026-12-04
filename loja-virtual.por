@@ -189,13 +189,8 @@ programa{
 					escreva("\nPressione ENTER para voltar ao menu...")
 					leia(tecla_pausa)
   }
-	funcao inicio(){
-		
-
-		// 1. LAÇO PRINCIPAL DO SISTEMA
-		enquanto (opcao_menu_principal != 0)
-		{
-			// Limpa a tela a cada iteração para manter o menu organizado
+  funcao exibir_menu_principal(){
+    // Limpa a tela a cada iteração para manter o menu organizado
 			limpa()
 
 			escreva("=== BEM-VINDO À NOSSA LOJA VIRTUAL ===\n")
@@ -208,6 +203,23 @@ programa{
 			escreva("0. Finalizar Compra e Ir ao Pagamento\n")
 			escreva("Escolha uma opção: ")
 			leia(opcao_menu_principal)
+  }
+  funcao exibir_menu_pagamento(){
+
+  }
+  funcao exibir_nota_fiscal(){
+
+  }
+  funcao listar_itens_comprados(){
+
+  }
+	funcao inicio(){
+		
+
+		// 1. LAÇO PRINCIPAL DO SISTEMA
+		enquanto (opcao_menu_principal != 0)
+		{
+			exibir_menu_principal()
 
 			escolha (opcao_menu_principal){
 				// ====================================================
